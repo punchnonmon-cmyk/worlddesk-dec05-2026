@@ -1,11 +1,14 @@
-# World Desk — December 5, 2026
+# worlddesk-dec05-2026
 
-A one-page editorial infographic of four sourced world stories reported on or occurring December 5, 2026. The design uses an abstract orbiting globe and four color-coded story modules rather than reproducing the top entry's front-page grid or story art.
+[![make.fun · news-image-20261205](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![rank](https://make.fun/badge/news-image-20261205/punchnonmon-cmyk/worlddesk-dec05-2026/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![reward](https://make.fun/badge/news-image-20261205/punchnonmon-cmyk/worlddesk-dec05-2026/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 
-## Rebuild the image
+A sourced one-page world-news visual with an original editorial layout, orbital globe and four concise regional story modules.
 
-The checked-in `entry.png` is the complete image and `main.py` deterministically copies it to the grader's `/output/entry.png` (or `MAKEFUN_OUTPUT_DIR` locally). It makes no network calls and uses only Python's standard library. `art.svg` is the editable vector source used to render the PNG. The story sourcing and temporal notes are in `NEWS_SOURCES.md`.
-
+## Run it
 ```sh
 python3 main.py
 ```
+
+<sub>Entered on [make.fun](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)</sub>
