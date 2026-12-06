@@ -1,0 +1,6 @@
+# News facts for the December 5 image
+
+- Ukraine: Reuters report (Dec. 5) says Ukrainian president reported four people killed in Russian attacks overnight and Saturday morning; missiles hit Kyiv and Kaniv near the Dnipro dam. Reuters-syndicated copies: https://www.investing.com/news/world-news/four-killed-by-russian-attacks-on-ukraine-zelenskiy-says-5068777 and https://www.thestar.com.my/news/world/2026/12/05/four-killed-by-russian-attacks-on-ukraine-zelenskiy-says .
+- U.S. F-16: CNBC (Dec. 5) relaying CENTCOM says pilot rescued in good condition after emergency ejection near Oman on Dec. 4; cause was under investigation. https://www.cnbc.com/2026/12/05/us-pilot-in-good-condition-after-jet-downed-near-iran-us-military.html
+- Gambia: AP report (published Dec. 5, updated later that day) says polls closed in presidential election; voting used marbles in metal drums, Barrow sought a third term; results expected Sunday. https://apnews.com/article/gambia-president-election-marbles-83fafad617e61a00124e8229472a4306
+- Reko Diq, Pakistan: BBC report updated Dec. 6 says official count was eight killed (three foreigners, five Pakistanis), with other hostages and 14 wounded reported; 7 attackers killed in rescue operation. The BBC update is after Dec. 5, so these numbers are latest context, not settled same-day facts. https://www.bbc.com/news/articles/cm782xw1dw56o
